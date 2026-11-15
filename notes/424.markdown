@@ -1,0 +1,58 @@
+---
+date: 2026-11-15
+---
+
+## Books
+
+This week I read:
+
+- [Imperial Earth][] by Arthur C. Clarke
+
+  I've had this on the shelf for a while but it's never appealed for some
+  reason, well I picked it up this week and it was very good.  The blurb mislead
+  me a bit, I was expecting a kind of intrigue / espionage story, maybe with a
+  terrorism angle, and kind of had the first part of that, but not in the way I
+  expected.
+
+[Imperial Earth]: https://en.wikipedia.org/wiki/Imperial_Earth
+
+
+## Roleplaying Games
+
+### Traveller
+
+This week we actually got into it, having spent almost all of last time on
+character creation.  We've played through most of the adventure *Safari World*,
+with the players meeting the Shriekers (they're calling them "Crickets") and
+establishing a basic shared vocabulary.  The Shriekers managed to explain that
+they need help clearing a mountain path somehow related to child-rearing, and
+the players (along with 2000 Shriekers acting as manual labourers) are working
+on it.  They cleared one obstacle and have scouted out the other two, so we'll
+wrap this up next time and on the way home the players will get the *real* hook
+for Secrets of the Ancients: news that their good friend "Uncle" Vlenn Backett
+has been murdered.
+
+Between sessions I wrote up a little dossier for each player character covering:
+
+- Their home world (at a much greater level of detail than what you'd get in a
+  ship's library).
+- Things specifically relating to their character on their home world (e.g., two
+  characters are from Regina: one knows more about the nobility, the other knows
+  more about the university).
+- A summary of character's area of expertise (e.g., the archaeologist character
+  knows stuff about the Ancients).
+- All their NPC connections: who they are, what their deal is, and how they met.
+
+I also wrote up a "ship's library", with just a short paragraph about each world
+in the subsector, along with a few other related topics.  I'll add to this as
+the campaign goes on, there are things I intentionally left out as they're
+spoilers.
+
+
+## Akkadian / Sumerian
+
+Yesterday I did the first lesson in John L. Hayes' *A Manual of Sumerian Grammar
+and Texts*.  It gets right into the cuneiform from the beginning, which is
+imposing but I guess for the best.  Sumerian seems quite an odd language so far
+though, mercifully, it does not have grammatical gender.  I'll take a lot of
+oddness over having to remember whether an inanimate object is male or female.

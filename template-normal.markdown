@@ -10,7 +10,7 @@ This week I read:
 
 ## [Roleplaying Games]
 
-## [Akkadian]
+## [Akkadian / Sumerian]
 
 ## [...]
 
